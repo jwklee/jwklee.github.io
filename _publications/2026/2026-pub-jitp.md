@@ -7,14 +7,8 @@ pub_date:       ""
 pub_last:       '<span class="badge badge-pill badge-publication badge-warning">Forthcoming</span>'
 semantic_scholar_id:
 abstract: >-
-  Some of the richest social science data come as open-ended, write-in responses.
-  Occupational data are a prime example, yet the difficulty of coding such free-text entries has long limited research.
-  We address this challenge by fine-tuning a large language model (LLM) to classify millions of write-in occupation fields into a standardized taxonomy.
-  Treating classification as a text-generation task, we supplement standard occupational descriptions with a large corpus of alternate job titles, generating synthetic data for infrequent occupations.
-  The resulting classifier matches or exceeds the accuracy of the US government’s benchmark tool, especially in the long tail of rare occupations.
-  We use this method to construct the Occupational Partisanship in the United States (OPUS) dataset, which assigns partisan scores to nearly all occupations in the O*NET standard classification.
-  Two findings illustrate its potential: (i) occupation predicts partisan identity as well as, or better than, county of residence; and (ii) majority-female occupations lean consistently Democratic.
-  Our approach provides a low-cost, generalizable framework for classifying write-in data and a new empirical lens on the political structure of the American labor market.
+  This study introduces OPUS, a dataset of partisan scores for nearly all U.S. occupations, built by using a fine-tuned large language model to classify millions of write-in job entries.
+  It finds that occupation predicts partisan identity as well as, or better than, county of residence, and that majority-female occupations lean consistently Democratic.
 cover:
 authors:
   - Scott Patterson
