@@ -1,5 +1,5 @@
 ---
-title:          "Pushed by Markets, Pulled by Machines: Economic Pressures and Backlash to the EU"
+title:          "Pushed by Markets, Pulled by Machines: Economic Pressures and the Backlash to the European Union"
 date:           2025-11-24 00:01:00 +0100
 selected:       true
 pub:            "European Union Politics"

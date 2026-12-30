@@ -4,7 +4,7 @@ date:           2026-06-19 00:01:00 +0100
 selected:       true
 pub:            "Journal of Public Policy"
 pub_date:       "2026"
-pub_last:       '<span class="badge badge-pill badge-publication badge-warning">Online First</span>'
+pub_last:       '<span class="badge badge-pill badge-publication badge-info">Vol. 46, No. 4</span>'
 semantic_scholar_id:
 abstract: >-
   This study shows how confidence in the welfare state shapes support for carbon taxation under economic uncertainty.
