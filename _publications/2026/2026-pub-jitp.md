@@ -2,6 +2,7 @@
 title:          "Teaching Machines to Read Occupations: Building the OPUS Dataset of Occupational Partisanship"
 date:           2026-12-01 00:01:00 +0100
 selected:       true
+forthcoming:    true  # remove this line and update `date` once published
 pub:            "Journal of Information Technology & Politics"
 pub_date:       ""
 pub_last:       '<span class="badge badge-pill badge-publication badge-warning">Forthcoming</span>'

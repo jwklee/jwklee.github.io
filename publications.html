@@ -6,10 +6,20 @@ body_attr: >-
   data-spy="scroll" data-target="#navbar-year" data-offset="100"
 ---
 
-{% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
+{% assign all_pubs = site.publications | sort: "date" | reverse %}
+{% assign forthcoming_pubs = all_pubs | where: "forthcoming", true %}
+{% assign pubs_by_year = all_pubs | where_exp: "item", "item.forthcoming != true" | group_by_exp: "item", "item.date | date: '%Y'" %}
 
 <div class="row">
     <div class="col-12 col-lg-10">
+        {% if forthcoming_pubs.size > 0 %}
+        <h2 class="pt-4" id="forthcoming">Forthcoming</h2>
+        <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
+            {% for item in forthcoming_pubs %}
+                {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
+            {% endfor %}
+        </div>
+        {% endif %}
         {% for year in pubs_by_year %}
         {% assign num_papers = year.items | size %}
         <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }}</h2>
@@ -23,6 +33,9 @@ body_attr: >-
 
     <div class="col-2 d-none d-lg-block">
         <div id="navbar-year" class="nav nav-pills flex-column sticky-top" style="top: 80px">
+            {% if forthcoming_pubs.size > 0 %}
+            <a class="nav-link d-block" href="#forthcoming">Forthcoming</a>
+            {% endif %}
             {% for year in pubs_by_year %}
             <a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>
             {% endfor %}
